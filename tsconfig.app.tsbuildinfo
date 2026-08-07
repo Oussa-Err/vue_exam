@@ -1,0 +1,1 @@
+{"root":["./src/api.ts","./src/jsonServerPlugin.ts","./src/main.ts","./src/types.ts","./src/vite-env.d.ts","./src/App.vue","./src/components/ContactForm.vue","./src/components/ContactItem.vue"],"version":"5.9.3"}
